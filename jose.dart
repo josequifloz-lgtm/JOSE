@@ -3,6 +3,8 @@ void main() {
     string? a = stdin.readLineSync();
     print("escriba su segundo nombre:");
     string? b = stdin.readLineSync();
+    print("escriba su primer apellido:");
+    string? c = stdin.readLineSync();
 
 
 
