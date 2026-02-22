@@ -7,6 +7,8 @@ void main() {
     string? c = stdin.readLineSync();
     print("escriba su segundo apellido:");
     string? d = stdin.readLineSync();
+    print("escriba su edad:");
+    string? a = stdin.readLineSync();
 
 
 
