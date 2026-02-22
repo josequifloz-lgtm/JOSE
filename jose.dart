@@ -8,7 +8,9 @@ void main() {
     print("escriba su segundo apellido:");
     string? d = stdin.readLineSync();
     print("escriba su edad:");
-    string? a = stdin.readLineSync();
+    string? e = stdin.readLineSync();
+    print("escriba su año de nacimiento:");
+    string? f = stdin.readLineSync();
 
 
 
