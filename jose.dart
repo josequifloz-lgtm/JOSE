@@ -11,11 +11,7 @@ void main() {
     string? e = stdin.readLineSync();
     print("escriba su año de nacimiento:");
     string? f = stdin.readLineSync();
-
-
-
-
-
-
-
+    print("Nombre completo: $primerNombre $segundoNombre $primerApellido $segundoApellido");
+    print("Edad: $edad");
+    print("Año de nacimiento: $añoNacimiento");
 }
